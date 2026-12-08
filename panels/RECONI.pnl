@@ -1,0 +1,30 @@
+)ATTR
+ % TYPE(TEXT) INTENS(HIGH)
+ + TYPE(TEXT) INTENS(LOW)
+ _ TYPE(INPUT) INTENS(HIGH) CAPS(ON) JUST(LEFT)
+ $ TYPE(OUTPUT) INTENS(HIGH) CAPS(OFF)
+)BODY
+%------------ RECONCILIATION - INPUT DATA MANAGER ------------
+%OPTION ===>_ICMD    +
++
+%   1+ Add Record to File 1 (IN1)
+%   2+ Add Record to File 2 (IN2)
+%   3+ Add Record to Both Files (IN1 & IN2)
+%   4+ Browse File 1 (IN1)
+%   5+ Browse File 2 (IN2)
+%   6+ Reset to Default Sample Data (MKDATA)
++
++  --- Enter Record Details (for Options 1, 2, or 3) ---
++  Account ID (6 chars)  ===>_INID  +      (e.g. 100009)
++  Name (max 20 chars)   ===>_INNAME              +
++  Amount (9 digits)     ===>_INAMT    +   (e.g. 000025000)
++  Batch Ref (File 2)    ===>_INREF     +  (optional, auto if blank)
++
+$IMSG1                                                          +
+$IMSG2                                                          +
++
++Press%F3+to return to Main Menu
+)INIT
+  .CURSOR = ICMD
+)PROC
+)END

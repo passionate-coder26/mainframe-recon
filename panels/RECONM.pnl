@@ -8,17 +8,18 @@
 %OPTION ===>_ZCMD    +
 +
 %   1+ View Statistics  - record counts of input and output
-%   2+ Submit Job       - run the reconciliation batch job
-%   3+ Monitor Status   - check the job status
-%   4+ View Matched     - browse matched records
-%   5+ View Unmatched   - browse unmatched records
-%   6+ View Errors      - browse error records
-%   7+ Run Db2 Version  - reconcile through Db2
+%   2+ Manage Inputs    - add custom records or reset default data
+%   3+ Run Sequential   - submit flat-file batch job (RECON01)
+%   4+ Run VSAM Version - submit VSAM KSDS batch job (RECON02)
+%   5+ Monitor Status   - check submitted job status
+%   6+ View Matched     - browse matched records
+%   7+ View Unmatched   - browse unmatched records
+%   8+ View Errors      - browse error records
 +
-$MSG1                                                      +
-$MSG2                                                      +
-$MSG3                                                      +
-$MSG4                                                      +
+$MSG1                                                          +
+$MSG2                                                          +
+$MSG3                                                          +
+$MSG4                                                          +
 +
 +Press%F3+to exit
 )INIT
