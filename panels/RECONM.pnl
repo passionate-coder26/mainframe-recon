@@ -15,6 +15,7 @@
 %   6+ View Matched     - browse matched records
 %   7+ View Unmatched   - browse unmatched records
 %   8+ View Errors      - browse error records
+%   9+ Export Report    - generate & browse downloadable report
 +
 $MSG1                                                          +
 $MSG2                                                          +

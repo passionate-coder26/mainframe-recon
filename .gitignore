@@ -10,3 +10,6 @@ zowe.config.user.json
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Downloaded local reports
+reports/
